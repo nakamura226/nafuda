@@ -2,7 +2,15 @@
 
 Claude Code のセッションに、GitHub の Issue 番号と PR 番号の名札を付けるプラグインです。
 
-VS Code のタブやセッションの一覧が、こう並びます。
+**Before**（Claude Code の自動のタイトル）
+
+![Before: タブの名前が「Speckit tasks.md T009」で、どの Issue の作業かわからない](docs/before.png)
+
+**After**（nafuda）
+
+![After: タブの名前が「#142 PR#145 CSV の書…」で、Issue 番号と PR 番号がわかる](docs/after.png)
+
+セッションの一覧も、こう並びます。
 
 ```
 #128 PR#131 ログイン画面のエラー表示を直す
@@ -78,6 +86,9 @@ Claude Code の `UserPromptSubmit` と `SessionStart` の hook が返す `hookSp
 ## English
 
 nafuda ("name tag") is a Claude Code plugin that puts the GitHub issue number and PR number at the start of each session's title, so the VS Code tabs and the session list read like `#128 PR#131 Fix the login error message`.
+
+![Before: the tab reads "Speckit tasks.md T009"](docs/before.png)
+![After: the tab reads "#142 PR#145 CSV の書…" with the issue and PR numbers](docs/after.png)
 
 ### Install
 
