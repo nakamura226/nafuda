@@ -1,0 +1,6 @@
+{
+  "name": "nafuda",
+  "description": "nafuda: GitHub issue and PR numbers in Claude Code session titles",
+  "owner": { "name": "Norihiro Nakamura" },
+  "plugins": [{ "name": "nafuda", "source": "./" }]
+}

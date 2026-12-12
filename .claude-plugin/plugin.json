@@ -1,0 +1,38 @@
+{
+  "name": "nafuda",
+  "version": "0.1.0",
+  "description": "Name tags for Claude Code sessions: puts the GitHub issue and PR numbers in the session title (VS Code tab, session list)",
+  "author": { "name": "Norihiro Nakamura" },
+  "homepage": "https://github.com/nakamura226/nafuda",
+  "repository": "https://github.com/nakamura226/nafuda",
+  "license": "MIT",
+  "keywords": ["session", "title", "tab", "github", "issue", "pull-request", "hooks", "spec-kit"],
+  "userConfig": {
+    "format": {
+      "type": "string",
+      "title": "名前の形 / Title format",
+      "description": "{issue} {pr} {title} {issue_number} を置き換える。空の項目は詰める / Placeholders: {issue} {pr} {title} {issue_number}",
+      "default": "{issue} {pr} {title}"
+    },
+    "max_length": {
+      "type": "number",
+      "title": "最大の文字数 / Max length",
+      "description": "これより長い名前は切る / Longer titles are cut",
+      "default": 80,
+      "min": 10,
+      "max": 200
+    },
+    "fetch_issue_title": {
+      "type": "boolean",
+      "title": "Issue のタイトルを付ける / Fetch issue title",
+      "description": "gh で Issue のタイトルを取って名前に入れる / Look up the issue title with gh",
+      "default": true
+    },
+    "spec_dir": {
+      "type": "string",
+      "title": "Spec Kit の specs フォルダ / Spec Kit specs dir",
+      "description": "spec のブランチを見分け、spec.md の冒頭から Issue 番号を取る / Used to detect spec branches and read the issue number from spec.md",
+      "default": "specs"
+    }
+  }
+}
